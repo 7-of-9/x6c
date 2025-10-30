@@ -1,0 +1,100 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: x5 - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS\TEMP\RSP8244.TMP" with contents
+[
+/nologo /ML /W3 /GR /GX /ZI /Od /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /FR"x5___Win32_Debug/" /Fo"x5___Win32_Debug/" /Fd"x5___Win32_Debug/" /FD /c 
+"C:\Dev\x6c_vc7\CBillBoard.cpp"
+"C:\Dev\x6c_vc7\CFighter.cpp"
+"C:\Dev\x6c_vc7\CGround.cpp"
+"C:\Dev\x6c_vc7\CLCDDigits.cpp"
+"C:\Dev\x6c_vc7\CMissile.cpp"
+"C:\Dev\x6c_vc7\CRenderObject.cpp"
+"C:\Dev\x6c_vc7\CSkyDome.cpp"
+"C:\Dev\x6c_vc7\CTextures.cpp"
+"C:\Dev\x6c_vc7\CTrack.cpp"
+"C:\Dev\x6c_vc7\CTrackObject.cpp"
+"C:\Dev\x6c_vc7\x4_utils.cpp"
+"C:\Dev\x6c_vc7\x6.cpp"
+"C:\Dev\x6c_vc7\D3DFrame\d3dapp.cpp"
+"C:\Dev\x6c_vc7\D3DFrame\d3denum.cpp"
+"C:\Dev\x6c_vc7\D3DFrame\d3dfile.cpp"
+"C:\Dev\x6c_vc7\D3DFrame\d3dframe.cpp"
+"C:\Dev\x6c_vc7\D3DFrame\d3dtextr.cpp"
+"C:\Dev\x6c_vc7\D3DFrame\d3dutil.cpp"
+]
+Creating command line "cl.exe @C:\WINDOWS\TEMP\RSP8244.TMP" 
+Creating temporary file "C:\WINDOWS\TEMP\RSP8245.TMP" with contents
+[
+dsound.lib vfw32.lib advapi32.lib dxguid.lib ddraw.lib kernel32.lib user32.lib gdi32.lib winmm.lib advapi32.lib dxguid.lib ddraw.lib kernel32.lib user32.lib gdi32.lib winmm.lib advapi32.lib dxguid.lib ddraw.lib kernel32.lib user32.lib gdi32.lib winmm.lib dxguid.lib winmm.lib ddraw.lib d3dim.lib d3dxof.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib /nologo /subsystem:windows /profile /map:"x5___Win32_Debug/x6.map" /debug /debugtype:both /machine:I386 /out:"x5___Win32_Debug/x6.exe" /libpath:"f:\mssdk\lib" /libpath:"d:\x5\dxf_lib" 
+.\x5___Win32_Debug\CBillBoard.obj
+.\x5___Win32_Debug\CFighter.obj
+.\x5___Win32_Debug\CGDIFonts.obj
+.\x5___Win32_Debug\CGround.obj
+.\x5___Win32_Debug\CLCDDigits.obj
+.\x5___Win32_Debug\CMissile.obj
+.\x5___Win32_Debug\CollisionDetectorA.obj
+.\x5___Win32_Debug\CRegistry.obj
+.\x5___Win32_Debug\CRenderObject.obj
+.\x5___Win32_Debug\CSkyDome.obj
+.\x5___Win32_Debug\CTextures.obj
+.\x5___Win32_Debug\CThread.obj
+.\x5___Win32_Debug\CTrack.obj
+.\x5___Win32_Debug\CTrackObject.obj
+.\x5___Win32_Debug\ddutil.obj
+.\x5___Win32_Debug\FastMath.obj
+.\x5___Win32_Debug\playsound.obj
+.\x5___Win32_Debug\wavread.obj
+.\x5___Win32_Debug\x4_utils.obj
+.\x5___Win32_Debug\x6.obj
+.\x5___Win32_Debug\d3dapp.obj
+.\x5___Win32_Debug\d3denum.obj
+.\x5___Win32_Debug\d3dfile.obj
+.\x5___Win32_Debug\d3dframe.obj
+.\x5___Win32_Debug\d3dmath.obj
+.\x5___Win32_Debug\d3dtextr.obj
+.\x5___Win32_Debug\d3dutil.obj
+.\x5___Win32_Debug\winmain.res
+]
+Creating command line "link.exe @C:\WINDOWS\TEMP\RSP8245.TMP"
+<h3>Output Window</h3>
+Compiling...
+CBillBoard.cpp
+CFighter.cpp
+c:\dev\x6c_vc7\cfighter.cpp(104) : warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
+c:\dev\x6c_vc7\cfighter.cpp(773) : warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
+c:\dev\x6c_vc7\cfighter.cpp(773) : warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
+c:\dev\x6c_vc7\cfighter.cpp(690) : warning C4101: 'p' : unreferenced local variable
+c:\dev\x6c_vc7\cfighter.cpp(2847) : warning C4018: '<' : signed/unsigned mismatch
+c:\dev\x6c_vc7\cfighter.cpp(2849) : warning C4018: '<' : signed/unsigned mismatch
+CGround.cpp
+CLCDDigits.cpp
+CMissile.cpp
+CRenderObject.cpp
+CSkyDome.cpp
+CTextures.cpp
+CTrack.cpp
+CTrackObject.cpp
+x4_utils.cpp
+x6.cpp
+d3dapp.cpp
+d3denum.cpp
+d3dfile.cpp
+d3dframe.cpp
+d3dtextr.cpp
+d3dutil.cpp
+Generating Code...
+Linking...
+
+
+
+<h3>Results</h3>
+x6.exe - 0 error(s), 6 warning(s)
+</pre>
+</body>
+</html>

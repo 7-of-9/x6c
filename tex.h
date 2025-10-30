@@ -1,0 +1,7 @@
+#define TRACK_TEX_START			0
+#define SKY_TEX_START			100
+#define GROUND_TEX_START		200
+#define HUD_TEX_START			300
+#define EXP_TEX_START			400
+#define VID_TEX_START			500
+#define MISC_TEX_START			600
